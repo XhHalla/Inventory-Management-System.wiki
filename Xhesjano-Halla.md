@@ -1,8 +1,3 @@
-# Xhesjano Halla
-
-
----
-
 ## Week 1  
 
 
