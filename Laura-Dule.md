@@ -1,8 +1,3 @@
-# Laura Dule
-
-
----
-
 ## Week 1  
 
 
