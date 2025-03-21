@@ -1,8 +1,3 @@
-# Ema Elezi
-
-
----
-
 ## Week 1  
 
 
