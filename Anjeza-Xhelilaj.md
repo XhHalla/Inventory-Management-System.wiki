@@ -1,8 +1,3 @@
-# Anjeza Xhelilaj
-
-
----
-
 ## Week 1  
 
 
